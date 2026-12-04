@@ -4,8 +4,8 @@ This repository contains my practical work for **Programming Through Problem Sol
 
 ## Student Details
 
-* **Name:** [Your Full Name]
-* **Roll No. / PRN:** [Your Roll Number / PRN]
+* **Name:** Rajveer Sagar Khade.
+* **Roll No. / PRN:** 75.
 * **Course:** Programming Through Problem Solving (PPS)
 * **Branch & Division:** [Your Branch & Division]
 * **Academic Year:** 2026–2027
