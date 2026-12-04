@@ -7,9 +7,9 @@ This repository contains my practical work for **Programming Through Problem Sol
 * **Name:** Rajveer Sagar Khade.
 * **Roll No. / PRN:** 75.
 * **Course:** Programming Through Problem Solving (PPS)
-* **Branch & Division:** [Your Branch & Division]
+* **Branch & Division:** CSE and A
 * **Academic Year:** 2026–2027
-* **Repository Link:** https://github.com[your-github-username]/PPS-Self-Learning
+* **Repository Link:** https://github.com/Rajveer8128/PPS-Self-Learning
 
 ## Assignments Index
 
