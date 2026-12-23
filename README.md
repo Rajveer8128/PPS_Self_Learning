@@ -9,8 +9,8 @@ This repository contains my practical work for **Programming Through Problem Sol
 * **Course:** Programming Through Problem Solving (PPS)
 * **Branch & Division:** CSE and A
 * **Academic Year:** 2026–2027
-* **Repository Link:** https://github.com/Rajveer8128/PPS_Self_Learning/blob/main/README.md
-
+* **Repository Link:** 
+https://github.com/Rajveer8128/PPS_Self_Learning
 ## Assignments Index
 
 1. **AI-Assisted Debugging (Syntax, Logic & Loops)**
